@@ -1,0 +1,46 @@
+
+#colom_L1,#colom_L2 
+{
+    background-color :#e6e9ff;
+}
+#titre_L1
+{
+    COLOR:rgb(0, 47, 255);
+    font-style: italic;
+    font-family:Arial;
+}
+.IMG
+{
+    width: 150px;;
+    height: 150px;;
+}
+.categories
+{
+    background-color: rgb(17, 116, 146);
+    font-size: 30px;
+}
+.PR
+{
+    background-color: rgb(19, 175, 167);
+    font-size: 20px;
+}
+.IMG
+{
+    width: 155px;
+    height: 155px;
+}
+.F
+{
+    text-align: center;
+    
+    
+    color:#e5e6ad;
+    
+    
+}
+.T
+{
+    margin: auto;
+
+    background-color:  #ADD8E6;
+}

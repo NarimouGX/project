@@ -1,0 +1,15 @@
+.F
+{
+    text-align: center;
+    color: #08baf5;
+}
+.T
+{
+    margin: auto;
+
+    background-color:  #ADD8E6;
+}
+body
+{
+    background-image: url(photos/showroom.jpeg);background-size: cover;
+}
